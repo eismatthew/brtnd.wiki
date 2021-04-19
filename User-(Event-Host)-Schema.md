@@ -3,14 +3,28 @@
 | column name     	| datatype 	| details                   	|
 |-----------------	|----------	|---------------------------	|
 | `id`              	| integer  	| not null, primary key     	|
-| `first_name`        	| string   	| not null,  	                |
-| `last_name`      	| string	| not null,                     |
+| `firstName`        	| string   	| not null,  	                |
+| `lastName`      	| string	| not null,                     |
 | `email`      	        | string	| not null, unique              |
-| `created_at`      	| datetime 	| not null                  	|
-| `updated_at`      	| datetime 	| not null                  	|
+| `password`      	| string	| not null, unique              |
+| `balance`      	| integer	| not null, default: 0          |
+| `date`      	        | date	        | not null                  	|
 
-* index on `username, unique: true`
-* index on `email, unique: true`
-* index on `session_token, unique: true`
 
+# **`Orders`**
+
+| column name     	| datatype 	| details                   	|
+|-----------------	|----------	|---------------------------	|
+| `id`              	| integer  	| not null, primary key     	|
+| `orderedBy`      	| integer	| not null, foreign key         |
+| `takenBy`        	| integer  	| allow_nil: true, foreign key  |
+| `headCount`      	| integer	| not null                      |
+| `tier`      	        | string	| not null                      |
+| `location`            | string	| not null                      |
+| `notes`      	        | string	| not null                      |
+| `price`      	        | string	| not null                      |
+| `date`               	| date	        | not null               	|
+
+orderedBy.ObjectId references `users` 
+takenBy ObjectId references `bartenders` 
 
