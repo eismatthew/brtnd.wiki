@@ -25,7 +25,7 @@
 | `price`      	        | integer	| not null                      |
 | `date`               	| date	        | not null               	|
 
-`orderedBy` references `USERS`
+`orderedBy` references a `USERS` object
 
-`takenBy` references `BARTENDER` 
+`takenBy` references a `BARTENDERS` object
 
