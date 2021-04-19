@@ -3,7 +3,8 @@
 | column name     	| datatype 	| details                   	|
 |-----------------	|----------	|---------------------------	|
 | `id`              	| integer  	| not null, primary key     	|
-| `username`        	| string   	| not null, indexed, unique 	|
+| `first_name`        	| string   	| not null, indexed, unique 	|
+| `last_name`      	| string	| not null, indexed, unique     |
 | `email`      	        | string	| not null, indexed, unique     |
 | `location`            | string        | not null                      |
 | `password_digest` 	| string   	| not null                  	|
