@@ -1,4 +1,4 @@
-This page is a temporary collection of both "User (Event Host)" and "User (Bartender)" Schemas.
+This page is a collection of both "User (Event Host)" and "User (Bartender)" Schemas.
 ***
 
 
