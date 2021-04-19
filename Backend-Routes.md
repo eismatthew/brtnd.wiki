@@ -1,3 +1,6 @@
+(currently in progress)
+
+
 # Backend Routes
 ## HTML
 * `GET /` `StaticPagesController#root`
@@ -5,12 +8,12 @@
 ## API Endpoints
 
 ### `users`
-* `GET /api/users/:id` - returns the user information of displayed tracks, likes, and for the User Search feature
+* `GET /api/users/:id` - returns user information
 * `POST /api/users` - sign up
 
 ### `bartenders` 
-`POST /api/bartenders/`
-`GET /api/bartenders/`
+* `POST /api/bartenders/`
+* `GET /api/bartenders/`
 
 ### `session`
 * `POST /api/session`  - log in
@@ -18,4 +21,4 @@
 
 
 ### `orders`
-* `DELETE /api/session` - log out
+* `DELETE /api/orders/:id` - delete order
