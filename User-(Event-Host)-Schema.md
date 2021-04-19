@@ -22,7 +22,7 @@
 | `tier`      	        | string	| not null                      |
 | `location`            | string	| not null                      |
 | `notes`      	        | string	| not null                      |
-| `price`      	        | string	| not null                      |
+| `price`      	        | integer	| not null                      |
 | `date`               	| date	        | not null               	|
 
 orderedBy.ObjectId references `users` 
