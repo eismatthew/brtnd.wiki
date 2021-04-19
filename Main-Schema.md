@@ -24,7 +24,7 @@ This page is a temporary collection of both "User (Event Host)" and "User (Barte
 | `id`              	| integer  	| required: true, primary key   |
 | `orderedBy`      	| integer	| required: true, foreign key   |
 | `takenBy`        	| integer  	| required: false, foreign key  |
-| `headCount`      	| integer	| required: true                |
+| `headCount`      	| integer	| required: true, minimum: 1    |
 | `tier`      	        | string	| required: true                |
 | `location`            | string	| required: true                |
 | `notes`      	        | string	| required: true                |
