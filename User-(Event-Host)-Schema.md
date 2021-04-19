@@ -25,6 +25,6 @@
 | `price`      	        | integer	| not null                      |
 | `date`               	| date	        | not null               	|
 
-`orderedBy` references `users` 
+`orderedBy` references `users`
 `takenBy` references `bartenders` 
 
