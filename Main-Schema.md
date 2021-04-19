@@ -40,9 +40,9 @@ This page is a temporary collection of both "User (Event Host)" and "User (Barte
 | column name     	| datatype 	| details                   	|
 |-----------------	|----------	|---------------------------	|
 | `id`              	| integer  	| not null, primary key     	|
-| `firstName`        	| string   	| not null, indexed, unique 	|
-| `lastName`      	| string	| not null, indexed, unique     |
-| `email`      	        | string	| not null, indexed, unique     |
+| `firstName`        	| string   	| not null	                |
+| `lastName`      	| string	| not null                      |
+| `email`      	        | string	| not null, unique              |
 | `balance`      	| integer	| not null, default: 0          |
 | `password` 	        | string   	| not null, minimum: 6          |
 | `orders`      	| array	        | allow_nil: true               |
