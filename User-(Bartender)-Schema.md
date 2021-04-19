@@ -1,3 +1,6 @@
+This page is for future use/organization.
+See Main Schema for an entire overview on our schemas.
+
 # **`BARTENDERS`**
 
 | column name     	| datatype 	| details                   	|
