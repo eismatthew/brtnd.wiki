@@ -25,6 +25,6 @@
 | `price`      	        | integer	| not null                      |
 | `date`               	| date	        | not null               	|
 
-orderedBy.ObjectId references `users` 
-takenBy ObjectId references `bartenders` 
+`orderedBy` references `users` 
+`takenBy` references `bartenders` 
 
