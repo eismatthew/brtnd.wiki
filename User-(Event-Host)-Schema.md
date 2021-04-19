@@ -26,5 +26,6 @@
 | `date`               	| date	        | not null               	|
 
 `orderedBy` references `users`
+
 `takenBy` references `bartenders` 
 
