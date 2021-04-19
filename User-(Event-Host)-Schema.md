@@ -3,10 +3,10 @@
 | column name     	| datatype 	| details                   	|
 |-----------------	|----------	|---------------------------	|
 | `id`              	| integer  	| not null, primary key     	|
-| `firstName`        	| string   	| not null,  	                |
-| `lastName`      	| string	| not null,                     |
+| `firstName`        	| string   	| not null	                |
+| `lastName`      	| string	| not null                      |
 | `email`      	        | string	| not null, unique              |
-| `password`      	| string	| not null, unique              |
+| `password`      	| string	| not null, minimum: 6          |
 | `balance`      	| integer	| not null, default: 0          |
 | `date`      	        | date	        | not null                  	|
 
