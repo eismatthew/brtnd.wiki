@@ -27,7 +27,7 @@ This page is a temporary collection of both "User (Event Host)" and "User (Barte
 | `headCount`      	| integer	| required: true, minimum: 1    |
 | `tier`      	        | string	| required: true                |
 | `location`            | string	| required: true                |
-| `notes`      	        | string	| required: true                |
+| `notes`      	        | textarea	| required: true                |
 | `price`      	        | integer	| required: true                |
 | `date`               	| date	        | required: true                |
 
