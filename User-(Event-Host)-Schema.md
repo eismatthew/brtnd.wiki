@@ -11,7 +11,7 @@
 | `date`      	        | date	        | not null                  	|
 
 
-# **`Orders`**
+# **`ORDERS`**
 
 | column name     	| datatype 	| details                   	|
 |-----------------	|----------	|---------------------------	|
