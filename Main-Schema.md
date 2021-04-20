@@ -14,7 +14,7 @@ This page is a collection of both "User (Event Host)" and "User (Bartender)" Sch
 | `email`      	        | string	| required: true, unique        |
 | `password`      	| string	| required: true, minimum: 6    |
 | `balance`      	| integer	| required: true, default: 0    |
-| `date`      	        | date	        | required: true                |
+| `created_at`      	| date	        | required: true                |
 
 
 # **`ORDERS`**
@@ -49,6 +49,6 @@ This page is a collection of both "User (Event Host)" and "User (Bartender)" Sch
 | `balance`      	| integer	| required: true, default: 0    |
 | `password` 	        | string   	| not null, minimum: 6          |
 | `orders`      	| array	        | required: false               |          
-| `date`      	        | date	        | required: true                |
+| `created_at`      	| date	        | required: true                |
 
 `orders` contains any number of `ORDER` ObjectIds and references an `ORDER` posted by a `USER`
