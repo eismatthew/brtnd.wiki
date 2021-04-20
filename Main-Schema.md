@@ -29,7 +29,9 @@ This page is a collection of both "User (Event Host)" and "User (Bartender)" Sch
 | `location`            | string	| required: true                |
 | `notes`      	        | textarea	| required: true                |
 | `price`      	        | integer	| required: true                |
-| `date`               	| date	        | required: true                |
+| `start_time`      	| date	        | required: true                |
+| `end_time`      	| date	        | required: true                |
+| `created_at`          | date	        | required: true                |
 
 `orderedBy` references a `USERS` object
 `takenBy` references a `BARTENDERS` object
