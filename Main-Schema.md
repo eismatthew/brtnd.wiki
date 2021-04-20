@@ -20,7 +20,7 @@ This page is a collection of both "User (Event Host)" and "User (Bartender)" Sch
 # **`ORDERS`**
 
 | column name     	| datatype 	| details                   	|
-|-----------------	|----------	|---------------------------	|
+|-----------------	|----------	|---------------------------	| 
 | `id`              	| integer  	| required: true, primary key   |
 | `orderedBy`      	| integer	| required: true, foreign key   |
 | `takenBy`        	| integer  	| required: false, foreign key  |
